@@ -1,3 +1,8 @@
+<!-- ALIBODAMA_PROJECT_PREVIEW -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Alibodama/Alibodama/main/assets/projects/alibat-panel.svg" width="100%" alt="AliBat Panel — ALIBODAMA project preview" />
+</div>
+
 [README (2).md](https://github.com/user-attachments/files/33017742/README.2.md)
 # AliBat Panel - Premium VPN Management
 
